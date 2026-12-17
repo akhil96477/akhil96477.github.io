@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#091311"/>
+      <stop offset="100%" stop-color="#0d1f1b"/>
+    </linearGradient>
+    <radialGradient id="glow2" cx="75%" cy="25%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#091311" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect width="800" height="500" fill="url(#glow2)"/>
+  <!-- Pipeline Mockup -->
+  <rect x="60" y="68" width="680" height="364" rx="18" fill="rgba(16,24,22,0.85)" stroke="rgba(16,185,129,0.28)" stroke-width="1.5"/>
+  <circle cx="92" cy="96" r="5" fill="#ef4444"/>
+  <circle cx="110" cy="96" r="5" fill="#eab308"/>
+  <circle cx="128" cy="96" r="5" fill="#10b981"/>
+  <text x="156" y="100" fill="#86efac" font-family="monospace" font-size="12" letter-spacing="1.5">CI/CD CLUSTER · LIVE TELEMETRY</text>
+  <!-- Stage Connectors -->
+  <line x1="175" y1="205" x2="625" y2="205" stroke="rgba(200,255,0,0.35)" stroke-width="3" stroke-dasharray="8 6"/>
+  <!-- Pipeline Nodes -->
+  <g>
+    <rect x="105" y="165" width="120" height="80" rx="14" fill="#112620" stroke="#10b981" stroke-width="2"/>
+    <text x="165" y="198" text-anchor="middle" fill="#fafafa" font-family="sans-serif" font-size="14" font-weight="600">BUILD</text>
+    <text x="165" y="222" text-anchor="middle" fill="#10b981" font-family="monospace" font-size="11">PASS · 18s</text>
+
+    <rect x="275" y="165" width="120" height="80" rx="14" fill="#112620" stroke="#c8ff00" stroke-width="2"/>
+    <text x="335" y="198" text-anchor="middle" fill="#fafafa" font-family="sans-serif" font-size="14" font-weight="600">TEST</text>
+    <text x="335" y="222" text-anchor="middle" fill="#c8ff00" font-family="monospace" font-size="11">142 / 142</text>
+
+    <rect x="445" y="165" width="120" height="80" rx="14" fill="#112620" stroke="#00d4ff" stroke-width="2"/>
+    <text x="505" y="198" text-anchor="middle" fill="#fafafa" font-family="sans-serif" font-size="14" font-weight="600">DOCKER</text>
+    <text x="505" y="222" text-anchor="middle" fill="#00d4ff" font-family="monospace" font-size="11">v2.4 PUSHED</text>
+
+    <rect x="615" y="165" width="95" height="80" rx="14" fill="rgba(200,255,0,0.14)" stroke="#c8ff00" stroke-width="2"/>
+    <text x="662" y="198" text-anchor="middle" fill="#c8ff00" font-family="sans-serif" font-size="14" font-weight="700">PROD</text>
+    <text x="662" y="222" text-anchor="middle" fill="#fafafa" font-family="monospace" font-size="11">99.98%</text>
+  </g>
+  <!-- Bottom Telemetry Bars -->
+  <rect x="105" y="285" width="605" height="108" rx="12" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)"/>
+  <g fill="#10b981" opacity="0.8">
+    <rect x="135" y="340" width="22" height="32" rx="4"/>
+    <rect x="172" y="325" width="22" height="47" rx="4"/>
+    <rect x="209" y="315" width="22" height="57" rx="4" fill="#c8ff00"/>
+    <rect x="246" y="330" width="22" height="42" rx="4"/>
+    <rect x="283" y="310" width="22" height="62" rx="4" fill="#c8ff00"/>
+    <rect x="320" y="322" width="22" height="50" rx="4"/>
+    <rect x="357" y="305" width="22" height="67" rx="4" fill="#00d4ff"/>
+    <rect x="394" y="328" width="22" height="44" rx="4"/>
+    <rect x="431" y="318" width="22" height="54" rx="4"/>
+  </g>
+  <text x="485" y="334" fill="#a3a3a3" font-family="monospace" font-size="12">UPTIME: 99.98%</text>
+  <text x="485" y="360" fill="#c8ff00" font-family="monospace" font-size="13">JENKINS × DOCKER</text>
+</svg>

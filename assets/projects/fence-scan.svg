@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="fsBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#19090b"/>
+      <stop offset="100%" stop-color="#0b0b0e"/>
+    </linearGradient>
+    <radialGradient id="fsGlow" cx="50%" cy="48%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#19090b" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#fsBg)"/>
+  <rect width="800" height="500" fill="url(#fsGlow)"/>
+  <!-- Induction Coil + Live Current Detection Waveform -->
+  <circle cx="250" cy="250" r="108" fill="none" stroke="rgba(239,68,68,0.35)" stroke-width="2" stroke-dasharray="10 6"/>
+  <circle cx="250" cy="250" r="72" fill="rgba(239,68,68,0.1)" stroke="#ef4444" stroke-width="2.5"/>
+  <polygon points="260,202 224,254 252,254 240,298 278,244 250,244" fill="#c8ff00"/>
+  <path d="M390 250 L450 250 L470 190 L495 310 L520 175 L545 320 L570 220 L595 250 L710 250" fill="none" stroke="#ef4444" stroke-width="3.5" stroke-linejoin="round"/>
+  <rect x="420" y="96" width="275" height="44" rx="12" fill="rgba(239,68,68,0.14)" stroke="rgba(239,68,68,0.45)"/>
+  <text x="557" y="123" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="13">ALERT · LIVE TAP DETECTED</text>
+</svg>

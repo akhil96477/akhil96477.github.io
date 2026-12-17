@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sbBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#130a1e"/>
+      <stop offset="100%" stop-color="#0a0a10"/>
+    </linearGradient>
+    <radialGradient id="sbGlow" cx="60%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#130a1e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sbBg)"/>
+  <rect width="800" height="500" fill="url(#sbGlow)"/>
+  <rect x="85" y="88" width="630" height="324" rx="18" fill="rgba(18,14,28,0.85)" stroke="rgba(168,85,247,0.35)"/>
+  <text x="122" y="136" fill="#c084fc" font-family="monospace" font-size="13" letter-spacing="1.5">SPRING BOOT · REST MICROSERVICE</text>
+  <g font-family="monospace" font-size="15">
+    <rect x="122" y="168" width="556" height="52" rx="10" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.28)"/>
+    <text x="144" y="200" fill="#10b981" font-weight="700">GET</text>
+    <text x="200" y="200" fill="#fafafa">/api/v1/services/health</text>
+    <text x="640" y="200" text-anchor="end" fill="#c8ff00">200 OK</text>
+
+    <rect x="122" y="236" width="556" height="52" rx="10" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.28)"/>
+    <text x="144" y="268" fill="#c084fc" font-weight="700">POST</text>
+    <text x="200" y="268" fill="#fafafa">/api/v1/orders/dispatch</text>
+    <text x="640" y="268" text-anchor="end" fill="#00d4ff">11 ms</text>
+
+    <rect x="122" y="304" width="556" height="52" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.08)"/>
+    <text x="144" y="336" fill="#c8ff00" font-weight="700">DOCKER</text>
+    <text x="220" y="336" fill="#d4d4d8">containerized · 3 replicas active</text>
+  </g>
+</svg>

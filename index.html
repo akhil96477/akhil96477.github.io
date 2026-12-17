@@ -13,21 +13,24 @@
 </head>
 <body class="preloading">
 
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" aria-hidden="true"></div>
+
   <!-- CINEMATIC PRELOADER -->
   <div id="preloader">
     <div class="intro-progress"></div>
     <h1 class="intro-title" data-text="DAVULA AKHIL">DAVULA AKHIL</h1>
   </div>
 
-  
-  <div id="three-container" style="position: absolute; top: 0; left: 0; width: 100%; height: 100vh; z-index: -1; pointer-events: none;"></div>
-  <div class="noise"></div>
+  <div id="three-container" aria-hidden="true"></div>
+  <div class="noise" aria-hidden="true"></div>
 
   <!-- NAV -->
   <nav class="nav">
     <a href="#" class="nav-logo">DA<span>.</span></a>
     <div class="nav-links">
       <a href="#work">Work</a>
+      <a href="#designs">Designs</a>
       <a href="#startup">Startup</a>
       <a href="#about">About</a>
       <a href="#stack">Stack</a>
@@ -37,29 +40,32 @@
 
   <!-- HERO -->
   <section class="hero">
-    <div class="hero-badge">
-      <span class="pulse"></span>
-      Open to work
+    <div class="hero-main">
+      <div class="hero-badge">
+        <span class="pulse"></span>
+        Open to work
+      </div>
+      <h1 class="hero-title">
+        <span class="hero-line">
+          <span class="hero-word" style="--i:0">I</span>
+          <span class="hero-word" style="--i:1">build</span>
+          <span class="hero-word hero-word--stroke" style="--i:2">digital</span>
+        </span>
+        <span class="hero-line">
+          <span class="hero-word hero-word--gradient" style="--i:3">experiences</span>
+          <span class="hero-word" style="--i:4">that</span>
+        </span>
+        <span class="hero-line">
+          <span class="hero-word" style="--i:5">stand</span>
+          <span class="hero-word hero-word--outline" style="--i:6">out.</span>
+        </span>
+      </h1>
+      <p class="hero-sub">
+        Davula Akhil — Full-Stack Developer, AI/ML Explorer &amp; Creative Designer based in India.
+        I craft software, motion graphics, and visual systems that solve real-world problems with clean code and bold ideas.
+      </p>
     </div>
-    <h1 class="hero-title">
-      <span class="hero-line">
-        <span class="hero-word" style="--i:0">I</span>
-        <span class="hero-word" style="--i:1">build</span>
-        <span class="hero-word hero-word--stroke" style="--i:2">digital</span>
-      </span>
-      <span class="hero-line">
-        <span class="hero-word hero-word--gradient" style="--i:3">experiences</span>
-        <span class="hero-word" style="--i:4">that</span>
-      </span>
-      <span class="hero-line">
-        <span class="hero-word" style="--i:5">stand</span>
-        <span class="hero-word hero-word--outline" style="--i:6">out.</span>
-      </span>
-    </h1>
-    <p class="hero-sub">
-      Davula Akhil — Full-Stack Developer, AI/ML Explorer & DevOps Practitioner based in India.
-      I design and build software that solves real-world problems with clean code and bold ideas.
-    </p>
+
     <div class="hero-footer">
       <a href="#work" class="hero-scroll">
         <span>Scroll to explore</span>
@@ -68,8 +74,8 @@
         </div>
       </a>
       <div class="hero-socials">
-        <a href="https://github.com/akhil96477" target="_blank">GitHub ↗</a>
-        <a href="https://linkedin.com/in/" target="_blank">LinkedIn ↗</a>
+        <a href="https://github.com/akhil96477" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn ↗</a>
         <a href="mailto:akhildavula@gmail.com">Email ↗</a>
       </div>
     </div>
@@ -81,7 +87,7 @@
       <span>THINK ✦ BUILD ✦ SHIP ✦ THINK ✦ BUILD ✦ SHIP ✦ THINK ✦ BUILD ✦ SHIP ✦ THINK ✦ BUILD ✦ SHIP ✦ </span>
     </div>
     <div class="kinetic-track kinetic-track--left">
-      <span class="outline">DESIGN ✦ CODE ✦ SCALE ✦ DESIGN ✦ CODE ✦ SCALE ✦ DESIGN ✦ CODE ✦ SCALE ✦ DESIGN ✦ CODE ✦ SCALE ✦ </span>
+      <span class="outline">DESIGN ✦ MOTION ✦ CODE ✦ DESIGN ✦ MOTION ✦ CODE ✦ DESIGN ✦ MOTION ✦ CODE ✦ DESIGN ✦ MOTION ✦ CODE ✦ </span>
     </div>
   </section>
 
@@ -92,12 +98,12 @@
       <span>JAVASCRIPT</span><span>★</span><span>JAVA</span><span>★</span>
       <span>SPRING BOOT</span><span>★</span><span>DOCKER</span><span>★</span>
       <span>JENKINS</span><span>★</span><span>TENSORFLOW</span><span>★</span>
-      <span>NODE.JS</span><span>★</span><span>AWS</span><span>★</span>
+      <span>CANVA DESIGN</span><span>★</span><span>MOTION GRAPHICS</span><span>★</span>
       <span>PYTHON</span><span>★</span><span>REACT</span><span>★</span>
       <span>JAVASCRIPT</span><span>★</span><span>JAVA</span><span>★</span>
       <span>SPRING BOOT</span><span>★</span><span>DOCKER</span><span>★</span>
       <span>JENKINS</span><span>★</span><span>TENSORFLOW</span><span>★</span>
-      <span>NODE.JS</span><span>★</span><span>AWS</span><span>★</span>
+      <span>CANVA DESIGN</span><span>★</span><span>MOTION GRAPHICS</span><span>★</span>
     </div>
   </div>
 
@@ -108,155 +114,360 @@
       <h2 class="section-title">Projects I've<br><em>crafted</em></h2>
     </div>
     <div class="bento">
-      <a href="https://github.com/akhil96477/Deep-CDG-X" target="_blank" class="bento-card bento-card--lg" data-project>
+      <a href="https://github.com/akhil96477/Deep-CDG-X" target="_blank" rel="noopener" class="bento-card bento-card--lg" data-project>
         <div class="bento-card__bg" style="--g1:#4f46e5;--g2:#7c3aed"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/deep-cdg-x.svg" alt="Deep-CDG-X neural code dependency graph visualization" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">01</div>
-          <h3 class="bento-card__title">Deep-CDG-X</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">Deep-CDG-X</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Deep learning research — neural architectures for code dependency graph analysis</p>
           <div class="bento-card__tags">
             <span>Python</span><span>TensorFlow</span><span>Deep Learning</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <a href="https://github.com/akhil96477/foodflow" target="_blank" class="bento-card" data-project>
+      <a href="https://github.com/akhil96477/foodflow" target="_blank" rel="noopener" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#ea580c;--g2:#f97316"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/foodflow.svg" alt="FoodFlow delivery tracking UI preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">02</div>
-          <h3 class="bento-card__title">FoodFlow</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">FoodFlow</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Full-stack food delivery app with real-time tracking</p>
           <div class="bento-card__tags">
             <span>JavaScript</span><span>React</span><span>Node.js</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <a href="https://github.com/akhil96477/crm-intelligence-system" target="_blank" class="bento-card" data-project>
+      <a href="https://github.com/akhil96477/crm-intelligence-system" target="_blank" rel="noopener" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#0891b2;--g2:#06b6d4"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/crm-intelligence.svg" alt="CRM Intelligence predictive analytics preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">03</div>
-          <h3 class="bento-card__title">CRM Intelligence</h3>
-          <p class="bento-card__desc">AI-powered CRM with predictive analytics & lead scoring</p>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">CRM Intelligence</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="bento-card__desc">AI-powered CRM with predictive analytics &amp; lead scoring</p>
           <div class="bento-card__tags">
             <span>Python</span><span>AI/ML</span><span>Analytics</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <a href="https://github.com/akhil96477/devops-portal" target="_blank" class="bento-card bento-card--wide" data-project>
+      <a href="https://github.com/akhil96477/devops-portal" target="_blank" rel="noopener" class="bento-card bento-card--wide" data-project>
         <div class="bento-card__bg" style="--g1:#059669;--g2:#10b981"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/devops-portal.svg" alt="DevOps Portal CI/CD monitoring dashboard preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">04</div>
-          <h3 class="bento-card__title">DevOps Portal</h3>
-          <p class="bento-card__desc">Centralized dashboard for CI/CD pipelines, deployments & infrastructure monitoring</p>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">DevOps Portal</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="bento-card__desc">Centralized dashboard for CI/CD pipelines, deployments &amp; infrastructure monitoring</p>
           <div class="bento-card__tags">
             <span>JavaScript</span><span>Jenkins</span><span>Docker</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <a href="https://github.com/akhil96477/react-dev-jenkins" target="_blank" class="bento-card" data-project>
+      <a href="https://github.com/akhil96477/react-dev-jenkins" target="_blank" rel="noopener" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#dc2626;--g2:#ef4444"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/react-jenkins.svg" alt="React Jenkins CI/CD automation preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">05</div>
-          <h3 class="bento-card__title">React × Jenkins</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">React × Jenkins</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">React app with complete CI/CD pipeline automation</p>
           <div class="bento-card__tags">
             <span>React</span><span>Jenkins</span><span>CI/CD</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <a href="https://github.com/akhil96477/springboot-dev" target="_blank" class="bento-card" data-project>
+      <a href="https://github.com/akhil96477/springboot-dev" target="_blank" rel="noopener" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#7c3aed;--g2:#a855f7"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/springboot-dev.svg" alt="SpringBoot Dev REST API microservice preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">06</div>
-          <h3 class="bento-card__title">SpringBoot Dev</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">SpringBoot Dev</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Production-ready microservice with RESTful APIs</p>
           <div class="bento-card__tags">
             <span>Java</span><span>Spring Boot</span><span>Docker</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <!-- AUISC Project -->
-      <a href="https://auisc.org" target="_blank" class="bento-card" data-project>
+      <a href="https://auisc.org" target="_blank" rel="noopener" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#2563eb;--g2:#3b82f6"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/auisc.svg" alt="auisc.org official website preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">07</div>
-          <h3 class="bento-card__title">auisc.org</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">auisc.org</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Developed the official website for the Anurag University IUCEE Student Chapter.</p>
           <div class="bento-card__tags">
             <span>Web Dev</span><span>IUCEE</span><span>Community</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <!-- Fence Scan -->
-      <a href="#" class="bento-card" data-project>
+      <a href="#designs" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#ef4444;--g2:#b91c1c"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/fence-scan.svg" alt="Fence Scan ESP32 current detection preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">08</div>
-          <h3 class="bento-card__title">Fence Scan</h3>
-          <p class="bento-card__desc">IoT device utilizing ESP32 & induction coils to detect live currents and identify illegal electricity tapping, complete with a custom monitoring dashboard.</p>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">Fence Scan</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
+          <p class="bento-card__desc">IoT device utilizing ESP32 &amp; induction coils to detect live currents and identify illegal electricity tapping, complete with a custom monitoring dashboard.</p>
           <div class="bento-card__tags">
             <span>IoT</span><span>ESP32</span><span>Hardware</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <!-- Smart Air AI -->
-      <a href="#" class="bento-card bento-card--wide" data-project>
+      <a href="#designs" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#10b981;--g2:#047857"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/smart-air-ai.svg" alt="Smart Air AI Edge ML sensor dashboard preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">09</div>
-          <h3 class="bento-card__title">Smart Air AI</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">Smart Air AI</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">ESP32-based air quality monitor running an embedded ML model (Edge AI) to analyze real-time sensor data against real-world environmental norms.</p>
           <div class="bento-card__tags">
             <span>Edge AI</span><span>ESP32</span><span>Machine Learning</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <!-- Smart College -->
-      <a href="#" class="bento-card bento-card--wide" data-project>
+      <a href="#designs" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#8b5cf6;--g2:#6d28d9"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/smart-college.svg" alt="Smart College IoT automation hub preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">10</div>
-          <h3 class="bento-card__title">Smart College</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">Smart College</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Transformed traditional college infrastructure into a fully automated, centralized IoT-driven environment using interconnected smart devices.</p>
           <div class="bento-card__tags">
             <span>IoT</span><span>Automation</span><span>Smart Infra</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
 
-      <!-- Teach Clone -->
-      <a href="#" class="bento-card" data-project>
+      <a href="#designs" class="bento-card" data-project>
         <div class="bento-card__bg" style="--g1:#ec4899;--g2:#be185d"></div>
+        <div class="bento-card__media">
+          <img src="assets/projects/teach-clone.svg" alt="Teach Clone EdTech platform preview" loading="lazy" decoding="async" />
+        </div>
         <div class="bento-card__content">
           <div class="bento-card__watermark">11</div>
-          <h3 class="bento-card__title">Teach Clone</h3>
+          <div class="bento-card__title-row">
+            <h3 class="bento-card__title">Teach Clone</h3>
+            <span class="bento-card__arrow" aria-hidden="true">↗</span>
+          </div>
           <p class="bento-card__desc">Contributed to an open-source EdTech platform clone, enhancing core learning features and UI components.</p>
           <div class="bento-card__tags">
             <span>EdTech</span><span>Open Source</span><span>Web</span>
           </div>
         </div>
-        <div class="bento-card__arrow">↗</div>
       </a>
     </div>
   </section>
+
+  <!-- DESIGNS & MOTION GRAPHICS -->
+  <section class="section" id="designs">
+    <div class="section-header section-header--split">
+      <div>
+        <span class="section-tag">/ Creative Studio</span>
+        <h2 class="section-title">Designs &amp;<br><em>motion graphics</em></h2>
+      </div>
+      <p class="section-lead">
+        Canva posters, brand identities, UI concepts, and procedural motion loops crafted alongside engineering builds. Click any card to inspect full-screen.
+      </p>
+    </div>
+
+    <!-- Interactive Live Motion Canvas Stage -->
+    <div class="motion-stage">
+      <div class="motion-stage__bar">
+        <span class="motion-stage__label" id="motion-mode-label">MODE 01 · GENERATIVE WAVE MESH</span>
+        <div class="motion-stage__controls" role="group" aria-label="Motion graphic presets">
+          <button type="button" class="pill-btn is-active" data-motion-mode="wave" aria-pressed="true">Wave Mesh</button>
+          <button type="button" class="pill-btn" data-motion-mode="orbital" aria-pressed="false">Orbital Pulse</button>
+          <button type="button" class="pill-btn" data-motion-mode="matrix" aria-pressed="false">Kinetic Field</button>
+        </div>
+      </div>
+      <div class="motion-stage__canvas-wrap">
+        <canvas id="motion-reel-canvas" aria-label="Interactive motion graphics canvas"></canvas>
+        <div class="motion-stage__overlay">
+          <span class="motion-chip">INTERACTIVE · MOVE CURSOR OR CLICK TO PULSE</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Category Filter Bar -->
+    <div class="design-filters" role="group" aria-label="Filter designs by category">
+      <button type="button" class="pill-btn is-active" data-design-filter="all" aria-pressed="true">All Works</button>
+      <button type="button" class="pill-btn" data-design-filter="canva" aria-pressed="false">Canva Designs</button>
+      <button type="button" class="pill-btn" data-design-filter="motion" aria-pressed="false">Motion Graphics</button>
+      <button type="button" class="pill-btn" data-design-filter="photo" aria-pressed="false">Photography</button>
+    </div>
+
+    <!-- Gallery Grid -->
+    <div class="designs-grid">
+      <button type="button" class="design-card" data-category="canva"
+        data-title="AUISC — #Forwardism (AUNSF 4.0)"
+        data-meta="Canva Design · Typography Poster"
+        data-desc="Bold split-contrast editorial poster designed in Canva for Anurag University National Student Forum 4.0 (2026).">
+        <div class="design-card__media">
+          <img src="assets/designs/auisc-forwardism.png" alt="AUISC Forwardism AUNSF 4.0 Canva poster design" loading="lazy" decoding="async" />
+          <span class="design-card__badge">Canva</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">AUISC — #Forwardism</h3>
+          <p class="design-card__sub">AUNSF 4.0 Keynote Poster</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card" data-category="canva"
+        data-title="Gaanabajaana — Edition 08 Teaser"
+        data-meta="Canva Design · Event Launch"
+        data-desc="Cobalt grid & musical notation teaser poster crafted for Gaanabajaana Edition 08.">
+        <div class="design-card__media">
+          <img src="assets/designs/gaanabajaana-ed8.jpg" alt="Gaanabajaana Edition 08 Get Ready Canva poster" loading="lazy" decoding="async" />
+          <span class="design-card__badge">Canva</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">Gaanabajaana — Edition 08</h3>
+          <p class="design-card__sub">Teaser &amp; Launch Graphic</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card" data-category="canva"
+        data-title="Gaanabajaana — Edition 03 Poster"
+        data-meta="Canva Design · Event Identity"
+        data-desc="Live jam-session event poster with QR registration and venue partner branding at The Siolim Cafe, Hyderabad.">
+        <div class="design-card__media">
+          <img src="assets/designs/gaanabajaana-ed3.jpg" alt="Gaanabajaana Edition 03 event poster" loading="lazy" decoding="async" />
+          <span class="design-card__badge">Canva</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">Gaanabajaana — Edition 03</h3>
+          <p class="design-card__sub">Event Poster &amp; Registration</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card" data-category="canva"
+        data-title="AUNSF 4.0 — Advisory Spotlight"
+        data-meta="Canva Design · Portrait Card"
+        data-desc="Speaker and advisory announcement card designed for Anurag University National Student Forum 4.0.">
+        <div class="design-card__media">
+          <img src="assets/designs/aunsf-advisory-akhil.jpg" alt="AUNSF 4.0 Advisory Akhil Davula poster" loading="lazy" decoding="async" />
+          <span class="design-card__badge">Canva</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">AUNSF 4.0 — Advisory</h3>
+          <p class="design-card__sub">Leadership Spotlight Card</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card" data-category="canva"
+        data-title="AUISC — Social Media Lead"
+        data-meta="Canva Design · Team Reveal"
+        data-desc="Editorial portrait reveal graphic for the AUISC Social Media Lead role at Anurag University.">
+        <div class="design-card__media">
+          <img src="assets/designs/aunsf-social-akhil.jpg" alt="AUISC Social Media Lead Akhil poster" loading="lazy" decoding="async" />
+          <span class="design-card__badge">Canva</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">AUISC — Social Media</h3>
+          <p class="design-card__sub">Chapter Identity Reveal</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card" data-category="motion"
+        data-title="Kinetic Orbit — Procedural Loop"
+        data-meta="Motion Graphics · 60FPS SVG Loop"
+        data-desc="Continuous vector orbital motion loop built for dark-mode hero intros and product transitions.">
+        <div class="design-card__media">
+          <img src="assets/designs/motion-kinetic.svg" alt="Kinetic Orbit animated SVG motion graphic" loading="lazy" decoding="async" />
+          <span class="design-card__badge design-card__badge--motion">Motion</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">Kinetic Orbit Loop</h3>
+          <p class="design-card__sub">Procedural Vector Motion</p>
+        </div>
+      </button>
+
+      <button type="button" class="design-card design-card--full" data-category="photo"
+        data-title="Maredumilli — Visual Story Collage"
+        data-meta="Photography &amp; Canva Collage · Travel"
+        data-desc="Panoramic Polaroid and film-strip travel collage from Maredumilli hills blending photography, doodles, and Telugu captions.">
+        <div class="design-card__media">
+          <img src="assets/designs/maredumilli-collage.jpg" alt="Maredumilli photography and Polaroid collage" loading="lazy" decoding="async" />
+          <span class="design-card__badge design-card__badge--photo">Photography</span>
+        </div>
+        <div class="design-card__body">
+          <h3 class="design-card__title">Maredumilli — Visual Story Collage</h3>
+          <p class="design-card__sub">Photography · Polaroid Editorial &amp; Travel Frames</p>
+        </div>
+      </button>
+    </div>
+  </section>
+
+  <!-- NATIVE LIGHTBOX MODAL -->
+  <dialog id="design-lightbox" class="design-lightbox" aria-labelledby="lightbox-title">
+    <div class="design-lightbox__inner">
+      <button type="button" id="lightbox-close" class="design-lightbox__close" aria-label="Close preview">✕</button>
+      <div class="design-lightbox__img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+      <div class="design-lightbox__info">
+        <span id="lightbox-meta" class="design-lightbox__meta"></span>
+        <h3 id="lightbox-title" class="design-lightbox__title"></h3>
+        <p id="lightbox-desc" class="design-lightbox__desc"></p>
+      </div>
+    </div>
+  </dialog>
 
   <!-- STARTUP -->
   <section class="section" id="startup">
@@ -264,7 +475,7 @@
       <span class="section-tag">/ Founder</span>
       <h2 class="section-title">Building<br><em>communities</em></h2>
     </div>
-    <a href="https://gaanabajaana.vercel.app" target="_blank" class="startup-banner" data-reveal>
+    <a href="https://gaanabajaana.vercel.app" target="_blank" rel="noopener" class="startup-banner" data-reveal>
       <div class="startup-banner__bg"></div>
       <div class="startup-banner__content">
         <h3 class="startup-banner__title">Gaanabajaana</h3>
@@ -296,38 +507,51 @@
       <span class="section-tag">/ About</span>
       <h2 class="section-title">A bit about<br><em>myself</em></h2>
     </div>
-    <div class="about-grid">
+    <div class="about-grid about-grid--media">
+      <div class="about-sidebar">
+        <div class="about-media">
+          <div class="about-media__frame">
+            <img src="assets/profile.jpg?v=3" alt="Davula Akhil portrait" loading="lazy" decoding="async" />
+          </div>
+          <div class="about-media__caption">
+            <span class="pulse"></span>
+            <span>Hyderabad · Builder &amp; Visual Creator</span>
+          </div>
+        </div>
+
+        <div class="about-info">
+          <div class="info-row">
+            <span class="info-label">Location</span>
+            <span class="info-value">India 🇮🇳</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Leadership</span>
+            <span class="info-value" style="line-height:1.5;">Founder @ Gaanabajaana<br>SM Lead @ AUISC</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Focus</span>
+            <span class="info-value">AI/ML · Full-Stack · Design</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Languages</span>
+            <span class="info-value">Python · JavaScript · Java</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Education</span>
+            <span class="info-value">B.Tech AI @ Anurag Univ.</span>
+          </div>
+          <div class="info-row">
+            <span class="info-label">Availability</span>
+            <span class="info-value available">Open to opportunities</span>
+          </div>
+        </div>
+      </div>
+
       <div class="about-text">
         <p class="about-lead">I'm a developer who believes <strong>great software is at the intersection of clean code, thoughtful design, and real impact.</strong></p>
         <p>As an Artificial Intelligence graduate from <strong>Anurag University</strong>, I have deep expertise in Machine Learning (ML) and Deep Learning (DL). My technical journey started with Python and IoT—tinkering with hardware and automating environments.</p>
         <p>Today, I build everything from complex deep learning research platforms to full-stack web applications, intelligent CRM systems, and CI/CD pipelines. I love connecting the dots between Edge AI hardware and the cloud.</p>
-        <p>Beyond coding, I have extensive experience in <strong>Event Management</strong>. I run my startup <strong>Gaanabajaana</strong>, serve as the <strong>Social Media Lead</strong> for the Anurag University IUCEE Student Chapter (AUISC), and explore photography and video editing in my free time.</p>
-      </div>
-      <div class="about-info">
-        <div class="info-row">
-          <span class="info-label">Location</span>
-          <span class="info-value">India 🇮🇳</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">Leadership</span>
-          <span class="info-value" style="line-height:1.5;">Founder @ Gaanabajaana<br>SM Lead @ AUISC</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">Focus</span>
-          <span class="info-value">AI/ML · Full-Stack · DevOps</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">Languages</span>
-          <span class="info-value">Python · JavaScript · Java</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">Education</span>
-          <span class="info-value">B.Tech AI @ Anurag Univ.</span>
-        </div>
-        <div class="info-row">
-          <span class="info-label">Availability</span>
-          <span class="info-value available">Open to opportunities</span>
-        </div>
+        <p>Beyond coding, I have extensive experience in <strong>Event Management</strong>, <strong>Canva Graphic Design</strong>, and <strong>Motion Visuals</strong>. I run my startup <strong>Gaanabajaana</strong>, serve as the <strong>Social Media Lead</strong> for the Anurag University IUCEE Student Chapter (AUISC), and explore photography and video editing in my free time.</p>
       </div>
     </div>
   </section>
@@ -340,51 +564,51 @@
     </div>
     <div class="stack-grid">
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" loading="lazy" decoding="async" />
         <span>Python</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" loading="lazy" decoding="async" />
         <span>JavaScript</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" loading="lazy" decoding="async" />
         <span>Java</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" loading="lazy" decoding="async" />
         <span>React</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" alt="Spring Boot" loading="lazy" decoding="async" />
         <span>Spring Boot</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" loading="lazy" decoding="async" />
         <span>Node.js</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" loading="lazy" decoding="async" />
         <span>Docker</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" alt="Jenkins" loading="lazy" decoding="async" />
         <span>Jenkins</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" alt="TensorFlow" loading="lazy" decoding="async" />
         <span>TensorFlow</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" loading="lazy" decoding="async" />
         <span>Git</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" alt="Linux" loading="lazy" decoding="async" />
         <span>Linux</span>
       </div>
       <div class="stack-card">
-        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" />
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg" alt="AWS" loading="lazy" decoding="async" />
         <span>AWS</span>
       </div>
       <div class="stack-card">
@@ -425,9 +649,9 @@
       <span class="cta-btn__arrow">→</span>
     </a>
     <div class="cta-links">
-      <a href="https://github.com/akhil96477" target="_blank">GitHub</a>
+      <a href="https://github.com/akhil96477" target="_blank" rel="noopener">GitHub</a>
       <span>·</span>
-      <a href="https://linkedin.com/in/" target="_blank">LinkedIn</a>
+      <a href="https://linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
       <span>·</span>
       <a href="mailto:akhildavula@gmail.com">Email</a>
     </div>
@@ -436,10 +660,11 @@
   <!-- FOOTER -->
   <footer class="footer">
     <span>© 2026 Davula Akhil</span>
-    <span>Built with ☕ & curiosity</span>
+    <span>Built with ☕ &amp; curiosity</span>
   </footer>
 
-  <script src="script.js?v=7"></script>
-  <script src="3d-scene.js"></script>
+  <script src="script.js?v=10"></script>
+  <script src="3d-scene.js?v=2"></script>
+  <script src="motion-graphics.js"></script>
 </body>
 </html>

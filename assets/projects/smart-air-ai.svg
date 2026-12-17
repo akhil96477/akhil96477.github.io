@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bg3" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#071a14"/>
+      <stop offset="100%" stop-color="#0b1218"/>
+    </linearGradient>
+    <linearGradient id="wave3" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="50%" stop-color="#c8ff00"/>
+      <stop offset="100%" stop-color="#00d4ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg3)"/>
+  <!-- Sensor Waveform & Edge AI Chip -->
+  <g stroke="rgba(255,255,255,0.06)" stroke-width="1">
+    <line x1="60" y1="150" x2="740" y2="150"/>
+    <line x1="60" y1="250" x2="740" y2="250"/>
+    <line x1="60" y1="350" x2="740" y2="350"/>
+  </g>
+  <path d="M60 300 Q 130 220, 200 280 T 340 240 T 480 260 T 620 190 T 740 220" fill="none" stroke="url(#wave3)" stroke-width="4" stroke-linecap="round"/>
+  <path d="M60 330 Q 140 290, 220 315 T 380 280 T 540 310 T 740 265" fill="none" stroke="rgba(0,212,255,0.35)" stroke-width="2" stroke-dasharray="6 6"/>
+  <!-- ESP32 Edge Chip Badge -->
+  <rect x="64" y="54" width="180" height="36" rx="18" fill="rgba(16,185,129,0.14)" stroke="rgba(16,185,129,0.4)"/>
+  <circle cx="86" cy="72" r="5" fill="#c8ff00"/>
+  <text x="102" y="77" fill="#c8ff00" font-family="monospace" font-size="12">ESP32 · TINYML</text>
+  <!-- AQI Readout Card -->
+  <rect x="520" y="54" width="215" height="92" rx="16" fill="rgba(255,255,255,0.04)" stroke="rgba(200,255,0,0.25)"/>
+  <text x="544" y="88" fill="#888" font-family="monospace" font-size="11" letter-spacing="1.5">REAL-TIME AQI</text>
+  <text x="544" y="124" fill="#c8ff00" font-family="sans-serif" font-size="34" font-weight="700">34 <tspan font-size="14" fill="#10b981">OPTIMAL</tspan></text>
+</svg>

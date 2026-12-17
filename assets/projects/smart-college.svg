@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="bgs" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#120b24"/>
+      <stop offset="100%" stop-color="#0b0b12"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bgs)"/>
+  <!-- Connected IoT Campus Mesh -->
+  <g stroke="rgba(139,92,246,0.4)" stroke-width="2">
+    <line x1="400" y1="250" x2="180" y2="140"/>
+    <line x1="400" y1="250" x2="620" y2="140"/>
+    <line x1="400" y1="250" x2="180" y2="360"/>
+    <line x1="400" y1="250" x2="620" y2="360"/>
+  </g>
+  <circle cx="400" cy="250" r="110" fill="none" stroke="rgba(200,255,0,0.22)" stroke-dasharray="8 6"/>
+  <circle cx="400" cy="250" r="44" fill="#1e1238" stroke="#c8ff00" stroke-width="2.5"/>
+  <text x="400" y="255" text-anchor="middle" fill="#c8ff00" font-family="monospace" font-size="13" font-weight="700">HUB</text>
+  <rect x="110" y="106" width="140" height="62" rx="12" fill="#17122b" stroke="#8b5cf6"/>
+  <text x="180" y="142" text-anchor="middle" fill="#e5e5e5" font-family="monospace" font-size="12">SMART HVAC</text>
+  <rect x="550" y="106" width="140" height="62" rx="12" fill="#17122b" stroke="#8b5cf6"/>
+  <text x="620" y="142" text-anchor="middle" fill="#e5e5e5" font-family="monospace" font-size="12">LIGHT GRID</text>
+  <rect x="110" y="330" width="140" height="62" rx="12" fill="#17122b" stroke="#00d4ff"/>
+  <text x="180" y="366" text-anchor="middle" fill="#e5e5e5" font-family="monospace" font-size="12">RFID ACCESS</text>
+  <rect x="550" y="330" width="140" height="62" rx="12" fill="#17122b" stroke="#c8ff00"/>
+  <text x="620" y="366" text-anchor="middle" fill="#e5e5e5" font-family="monospace" font-size="12">POWER OPT</text>
+</svg>

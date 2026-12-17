@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="rjBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#190a0a"/>
+      <stop offset="100%" stop-color="#0b0b10"/>
+    </linearGradient>
+    <radialGradient id="rjGlow" cx="65%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#ef4444" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#190a0a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#rjBg)"/>
+  <rect width="800" height="500" fill="url(#rjGlow)"/>
+  <!-- React Atom + Jenkins Pipeline -->
+  <g transform="translate(260 250)" fill="none" stroke="#00d4ff" stroke-width="2.5">
+    <ellipse rx="110" ry="42" transform="rotate(30)"/>
+    <ellipse rx="110" ry="42" transform="rotate(-30)"/>
+    <ellipse rx="110" ry="42" transform="rotate(90)"/>
+    <circle r="14" fill="#00d4ff"/>
+  </g>
+  <path d="M410 250 L510 250" stroke="#c8ff00" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="520" y="175" width="190" height="150" rx="18" fill="rgba(255,255,255,0.04)" stroke="rgba(239,68,68,0.45)" stroke-width="2"/>
+  <text x="615" y="226" text-anchor="middle" fill="#fca5a5" font-family="monospace" font-size="13">JENKINSFILE</text>
+  <text x="615" y="264" text-anchor="middle" fill="#c8ff00" font-family="sans-serif" font-size="22" font-weight="700">DEPLOYED</text>
+  <text x="615" y="294" text-anchor="middle" fill="#9ca3af" font-family="monospace" font-size="12">AUTO BUILD #84</text>
+</svg>
