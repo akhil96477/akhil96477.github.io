@@ -91,6 +91,16 @@ document.querySelectorAll(
 if (prefersReducedMotion) {
   document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('visible'));
 } else {
+  const revealAllVisible = () => {
+    const vh = window.innerHeight || document.documentElement.clientHeight;
+    document.querySelectorAll('[data-reveal]:not(.visible)').forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.top < vh * 0.98 && rect.bottom > 0) {
+        el.classList.add('visible');
+      }
+    });
+  };
+
   const observer = new IntersectionObserver((entries) => {
     entries.forEach((entry) => {
       if (entry.isIntersecting) {
@@ -99,13 +109,17 @@ if (prefersReducedMotion) {
         const idx = Math.max(0, siblings.indexOf(entry.target));
         setTimeout(() => {
           entry.target.classList.add('visible');
-        }, Math.min(idx * 70, 360));
+        }, Math.min(idx * 60, 300));
         observer.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+  }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
 
   document.querySelectorAll('[data-reveal]').forEach((el) => observer.observe(el));
+  window.addEventListener('scroll', revealAllVisible, { passive: true });
+  window.addEventListener('hashchange', () => setTimeout(revealAllVisible, 80));
+  window.addEventListener('load', revealAllVisible);
+  setTimeout(revealAllVisible, 300);
 }
 
 // ── 3D TILT FOR BENTO & DESIGN CARDS ──
